@@ -21,7 +21,12 @@ A full-featured **ToDo List web application** built with **JavaScript, HTML, CSS
 - **Storage:** database (myPhp)
 
 ## Screenshots
-f
+![image](https://github.com/user-attachments/assets/c0bf0334-d5b7-4d44-817b-a7e103b62336)
+![image](https://github.com/user-attachments/assets/b5e53388-7dac-4c71-a618-0d2354e006eb)
+![image](https://github.com/user-attachments/assets/0a8accec-cfb1-41bb-9c6a-241ba0e6872b)
+![image](https://github.com/user-attachments/assets/f46dfd0a-b824-4219-a9c1-9201a57844bb)
+
+
 
 ## Installation
 on process 
